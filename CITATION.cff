@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "CARD-RC: Cross-Scale Consistent Reverse Distillation for Resolution-Robust Visual Defect Inspection"
+repository-code: "https://github.com/Dsstone/CARD-RC"
+license: MIT
+authors:
+  - family-names: Lee
+    given-names: Che-Wei
+    orcid: "https://orcid.org/0009-0004-3657-2622"
+  - family-names: Chen
+    given-names: Chih-Cheng
+  - family-names: Lin
+    given-names: Feng-Cheng
+preferred-citation:
+  type: article
+  title: "Cross-Scale Consistent Reverse Distillation for Resolution-Robust Visual Defect Inspection in Intelligent Manufacturing Systems"
+  authors:
+    - family-names: Lee
+      given-names: Che-Wei
+      orcid: "https://orcid.org/0009-0004-3657-2622"
+    - family-names: Chen
+      given-names: Chih-Cheng
+    - family-names: Lin
+      given-names: Feng-Cheng
+  journal: "Computer Modeling in Engineering & Sciences"
+  notes: "Under review"

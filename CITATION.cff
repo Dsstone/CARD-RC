@@ -3,6 +3,10 @@ message: "If you use this code, please cite the paper."
 title: "CARD-RC: Cross-Scale Consistent Reverse Distillation for Resolution-Robust Visual Defect Inspection"
 repository-code: "https://github.com/Dsstone/CARD-RC"
 license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25436934"
+    description: "Checkpoints and per-image results (Zenodo)"
 authors:
   - family-names: Lee
     given-names: Che-Wei

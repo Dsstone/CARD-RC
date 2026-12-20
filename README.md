@@ -38,7 +38,7 @@ Each part looks for `data/` and `visa/` in its own folder by default.
 
 ## Checkpoints and per-image results
 
-The checkpoints of the main model (15 MVTec AD categories and 12 VisA objects) and the per-image scores of every controlled-study run are archived on Zenodo: **[DOI]**.
+The checkpoints of the main model (15 MVTec AD categories and 12 VisA objects) and the per-image scores of every controlled-study run are archived on Zenodo: [doi:10.5281/zenodo.25436934](https://doi.org/10.5281/zenodo.25436934).
 
 ## Part 1: main model (`main_model/`)
 
